@@ -1,0 +1,5 @@
+bin/
+~$*
+*.docx
+
+.DS_Store
